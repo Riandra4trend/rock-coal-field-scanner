@@ -1,0 +1,81 @@
+import type { TTranslation } from "@/lib/i18n/locale";
+import type {
+	CAPTURE_MESSAGE_EN,
+	MEASUREMENT_ERROR_MESSAGE_EN,
+	SAMPLE_ID_ERROR_MESSAGE_EN,
+} from "@/messages/capture/message";
+
+export const CAPTURE_MESSAGE_ID: TTranslation<typeof CAPTURE_MESSAGE_EN> = {
+	TITLE: "Sampel baru",
+	SUBTITLE: "Beri label, foto, ukur. Semuanya tersimpan di ponsel ini lebih dulu.",
+	PHOTO_LABEL: "Foto sampel",
+	PHOTO_HINT: "Isi bingkai dengan permukaan yang segar dan kering. Hindari silau dan bayangan.",
+	TAKE_PHOTO: "Ambil foto",
+	CHOOSE_PHOTO: "Pilih gambar",
+	REPLACE_PHOTO: "Ganti",
+	PHOTO_SIZE: "{width} x {height} px",
+	SAMPLE_ID_LABEL: "Kode sampel",
+	SAMPLE_ID_HINT: "Pindai label kantong atau ketik kodenya.",
+	SAMPLE_ID_PLACEHOLDER: "CP-26-0000",
+	SCAN_LABEL: "Pindai label",
+	BLOCK_LABEL: "Blok pit atau parit uji",
+	BLOCK_PLACEHOLDER: "PB-05",
+	LOCATION_LABEL: "Posisi",
+	LOCATION_WAITING: "Mencari posisi GPS",
+	LOCATION_DENIED: "Izin lokasi mati. Sampel tersimpan tanpa posisi.",
+	LOCATION_UNAVAILABLE: "Belum ada posisi GPS.",
+	LOCATION_REFRESH: "Perbarui GPS",
+	LOCATION_ACCURACY: "akurasi {metres} m",
+	MEASUREMENTS_TITLE: "Pengukuran lapangan",
+	MEASUREMENTS_HINT: "Opsional. Dari alat ukur kadar air dan proksimat lapangan.",
+	BASIS_LABEL: "Basis nilai",
+	BASIS_AR: "Sebagaimana diterima",
+	BASIS_AD: "Kering udara",
+	TOTAL_MOISTURE: "Kadar air total",
+	AIR_DRIED_MOISTURE: "Kadar air kering udara",
+	ASH: "Abu",
+	VOLATILE_MATTER: "Zat terbang",
+	FIXED_CARBON: "Karbon tertambat, dari selisih",
+	FIXED_CARBON_MEASURED: "Karbon tertambat",
+	FIXED_CARBON_HINT: "Opsional. Hanya jika alat melaporkannya; analisis harus genap 100%.",
+	TOTAL_SULFUR: "Sulfur total",
+	TOTAL_SULFUR_HINT: "Opsional. Dipakai untuk suku zat mineral rumus Parr.",
+	DEVICE_TITLE: "Disaring di ponsel ini",
+	DEVICE_RUNNING: "Menyaring foto di ponsel ini",
+	DEVICE_NOTE:
+		"Indikatif, dihitung luring oleh model {version} dengan target cakupan {coverage}. Server menyaring foto lagi saat sampel tersinkron.",
+	DEVICE_UNAVAILABLE:
+		"Penyaringan di ponsel tidak tersedia untuk foto ini. Server menyaringnya saat sampel tersinkron.",
+	DEVICE_NO_CLASS: "Tidak ada kelas yang lolos ambangnya; ini hanya kelas yang paling mungkin.",
+	DEVICE_UNFAMILIAR: "Foto ini tidak mirip foto pelatihan. Anggap kelasnya tidak andal.",
+	PXRF_TITLE: "XRF genggam",
+	PXRF_HINT: "Opsional. Lampirkan ekspor CSV dari alat untuk sampel ini.",
+	PXRF_ATTACH: "Lampirkan CSV",
+	PXRF_REMOVE: "Hapus",
+	PXRF_SUMMARY: "{readings} pembacaan, unsur {elements}",
+	PXRF_OTHER_SAMPLE: "Berkas ini menyebut kode sampel lain: {ids}",
+	NOTES_LABEL: "Catatan",
+	NOTES_PLACEHOLDER: "Lapisan, kedalaman, apa pun yang perlu diketahui lab",
+	SAVE: "Simpan sampel",
+	SAVING: "Menyimpan",
+	SAVED_TITLE: "Tersimpan di ponsel ini",
+	SAVED_BODY: "Sampel tersinkron otomatis saat ada sinyal.",
+	VIEW_SAMPLE: "Buka sampel",
+	NOTHING_TO_SAVE: "Tambahkan foto, nilai lapangan, atau berkas pXRF sebelum menyimpan.",
+	DUPLICATE_ID: "Sampel dengan kode ini sudah menunggu sinkron.",
+	STORAGE_FULL:
+		"Ruang ponsel ini habis untuk sampel. Sinkronkan, lalu hapus sampel tersinkron di Pengaturan.",
+	FIX_ERRORS: "Periksa kolom yang ditandai.",
+};
+
+export const MEASUREMENT_ERROR_MESSAGE_ID: TTranslation<typeof MEASUREMENT_ERROR_MESSAGE_EN> = {
+	required: "Wajib diisi",
+	not_a_number: "Masukkan angka, misalnya 31,6",
+	range: "Harus 0 atau lebih dan di bawah 100",
+	exceeds_100: "Kadar air, abu, dan zat terbang melebihi 100%",
+	not_closed: "Kadar air, abu, zat terbang, dan karbon tertambat harus berjumlah 100% (selisih 0,5)",
+};
+
+export const SAMPLE_ID_ERROR_MESSAGE_ID: TTranslation<typeof SAMPLE_ID_ERROR_MESSAGE_EN> = {
+	INVALID: "Gunakan huruf kapital, angka, dan tanda hubung, misalnya CP-26-0142",
+};

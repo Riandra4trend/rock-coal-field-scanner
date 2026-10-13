@@ -1,0 +1,12 @@
+Sample ID,Reading No,Element,Concentration,Unit,Error,LOD,Surface
+QV-26-0031,1,Au,<LOD,ppm,,6.0,rough face
+QV-26-0031,2,Au,14.2,ppm,4.1,6.0,rough face
+QV-26-0031,3,Au,<LOD,ppm,,6.5,rough face
+QV-26-0031,1,As,410,ppm,35,12,rough face
+QV-26-0031,2,As,520,ppm,40,12,rough face
+QV-26-0031,1,Pb,1650,ppm,60,15,rough face
+QV-26-0031,2,Pb,1720,ppm,65,15,rough face
+QV-26-0031,1,Cu,560,ppm,90,25,rough face
+QV-26-0031,2,Cu,590,ppm,110,25,rough face
+QV-26-0031,1,Fe,4.8,%,0.2,0.01,rough face
+QV-26-0031,1,S,1.9,%,0.15,0.05,rough face

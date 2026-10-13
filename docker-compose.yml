@@ -1,0 +1,37 @@
+# Local stack: the screening API and the Expo web export behind nginx.
+# Validate with `npm run compose:check`. Build the web export first (npm run build:mobile) for the web service.
+# Nothing in this prototype has been deployed; these files are not a production configuration.
+
+name: rock-coal-field-scanner
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        APP_VERSION: "0.1.0"
+    environment:
+      SCANNER_ENV: production
+      LOG_LEVEL: info
+      SCANNER_CORS_ORIGINS: http://localhost:8080
+      SCANNER_TARGET_COVERAGE: "0.9"
+      SCANNER_PREDICTION_LEVEL: "0.9"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - scanner-data:/data
+    restart: unless-stopped
+
+  web:
+    image: nginx:1.27-alpine
+    depends_on:
+      - api
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./mobile/dist:/usr/share/nginx/html:ro
+    restart: unless-stopped
+
+volumes:
+  scanner-data:

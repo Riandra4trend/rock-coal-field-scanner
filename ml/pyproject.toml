@@ -1,0 +1,24 @@
+[project]
+name = "field-scanner-ml"
+version = "0.1.0"
+description = "Synthetic texture generator, texture classifier training, ONNX export and conformal calibration"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "scanner-core",
+  "numpy>=2.1",
+  "pillow>=11.0",
+  "scikit-learn>=1.5",
+  "skl2onnx>=1.17",
+  "onnx>=1.16",
+  "onnxruntime>=1.20",
+]
+
+[tool.uv.sources]
+scanner-core = { workspace = true }
+
+[tool.uv.build-backend]
+module-name = "scanner_ml"
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"

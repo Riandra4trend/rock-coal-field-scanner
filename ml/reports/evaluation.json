@@ -1,0 +1,433 @@
+{
+  "generated_at": "2026-10-13T20:14:02+00:00",
+  "data": "synthetic only",
+  "splits": {
+    "train": {
+      "per_class": 240,
+      "seed": 101,
+      "camera": "field"
+    },
+    "calibration": {
+      "per_class": 150,
+      "seed": 202,
+      "camera": "field"
+    },
+    "test": {
+      "per_class": 150,
+      "seed": 303,
+      "camera": "field"
+    },
+    "shifted_test": {
+      "per_class": 80,
+      "seed": 404,
+      "camera": "shifted"
+    }
+  },
+  "timing_seconds": {
+    "render_and_featurise": 0.0,
+    "fit": 0.14
+  },
+  "features_from_cache": true,
+  "test": {
+    "unfamiliar_photo_rate": 0.0158,
+    "classification": {
+      "count": 1200,
+      "top1_accuracy": 0.9175,
+      "per_class_recall": {
+        "coal_low_rank": 0.9067,
+        "coal_medium_rank": 0.8067,
+        "coal_high_rank": 0.8533,
+        "sandstone": 0.9867,
+        "claystone": 0.9,
+        "limestone": 0.92,
+        "quartz_vein": 0.9667,
+        "laterite": 1.0
+      },
+      "confusion_matrix": [
+        [
+          136,
+          10,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          9,
+          121,
+          17,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          18,
+          128,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          148,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          0,
+          135,
+          7,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          6,
+          138,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          145,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "conformal": {
+      "marginal": {
+        "0.95": {
+          "target_coverage": 0.95,
+          "empirical_coverage": 0.9558,
+          "mean_set_size": 1.083,
+          "singleton_rate": 0.9167,
+          "per_class_coverage": {
+            "coal_low_rank": 0.9533,
+            "coal_medium_rank": 0.8867,
+            "coal_high_rank": 0.9467,
+            "sandstone": 0.9933,
+            "claystone": 0.9333,
+            "limestone": 0.96,
+            "quartz_vein": 0.9733,
+            "laterite": 1.0
+          }
+        },
+        "0.90": {
+          "target_coverage": 0.9,
+          "empirical_coverage": 0.9175,
+          "mean_set_size": 1.0,
+          "singleton_rate": 1.0,
+          "per_class_coverage": {
+            "coal_low_rank": 0.9067,
+            "coal_medium_rank": 0.8067,
+            "coal_high_rank": 0.8533,
+            "sandstone": 0.9867,
+            "claystone": 0.9,
+            "limestone": 0.92,
+            "quartz_vein": 0.9667,
+            "laterite": 1.0
+          }
+        },
+        "0.80": {
+          "target_coverage": 0.8,
+          "empirical_coverage": 0.9175,
+          "mean_set_size": 1.0,
+          "singleton_rate": 1.0,
+          "per_class_coverage": {
+            "coal_low_rank": 0.9067,
+            "coal_medium_rank": 0.8067,
+            "coal_high_rank": 0.8533,
+            "sandstone": 0.9867,
+            "claystone": 0.9,
+            "limestone": 0.92,
+            "quartz_vein": 0.9667,
+            "laterite": 1.0
+          }
+        }
+      },
+      "class_conditional": {
+        "0.95": {
+          "target_coverage": 0.95,
+          "empirical_coverage": 0.9742,
+          "mean_set_size": 1.237,
+          "singleton_rate": 0.7983,
+          "per_class_coverage": {
+            "coal_low_rank": 0.9667,
+            "coal_medium_rank": 0.98,
+            "coal_high_rank": 0.9467,
+            "sandstone": 0.98,
+            "claystone": 0.9933,
+            "limestone": 0.9667,
+            "quartz_vein": 0.9667,
+            "laterite": 0.9933
+          }
+        },
+        "0.90": {
+          "target_coverage": 0.9,
+          "empirical_coverage": 0.9358,
+          "mean_set_size": 1.047,
+          "singleton_rate": 0.9533,
+          "per_class_coverage": {
+            "coal_low_rank": 0.92,
+            "coal_medium_rank": 0.9133,
+            "coal_high_rank": 0.8733,
+            "sandstone": 0.9867,
+            "claystone": 0.9333,
+            "limestone": 0.9067,
+            "quartz_vein": 0.9533,
+            "laterite": 1.0
+          }
+        },
+        "0.80": {
+          "target_coverage": 0.8,
+          "empirical_coverage": 0.9192,
+          "mean_set_size": 1.0,
+          "singleton_rate": 1.0,
+          "per_class_coverage": {
+            "coal_low_rank": 0.9067,
+            "coal_medium_rank": 0.82,
+            "coal_high_rank": 0.8533,
+            "sandstone": 0.9867,
+            "claystone": 0.9,
+            "limestone": 0.92,
+            "quartz_vein": 0.9667,
+            "laterite": 1.0
+          }
+        }
+      }
+    }
+  },
+  "shifted_test": {
+    "unfamiliar_photo_rate": 0.0109,
+    "classification": {
+      "count": 640,
+      "top1_accuracy": 0.6344,
+      "per_class_recall": {
+        "coal_low_rank": 0.6625,
+        "coal_medium_rank": 0.35,
+        "coal_high_rank": 0.8,
+        "sandstone": 0.6875,
+        "claystone": 0.7625,
+        "limestone": 0.3625,
+        "quartz_vein": 0.5875,
+        "laterite": 0.8625
+      },
+      "confusion_matrix": [
+        [
+          53,
+          6,
+          3,
+          1,
+          14,
+          0,
+          1,
+          2
+        ],
+        [
+          19,
+          28,
+          21,
+          2,
+          9,
+          0,
+          0,
+          1
+        ],
+        [
+          6,
+          5,
+          64,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          55,
+          6,
+          0,
+          0,
+          9
+        ],
+        [
+          3,
+          4,
+          4,
+          5,
+          61,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          33,
+          29,
+          14,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          6,
+          20,
+          2,
+          47,
+          0
+        ],
+        [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          69
+        ]
+      ]
+    },
+    "conformal": {
+      "marginal": {
+        "0.95": {
+          "target_coverage": 0.95,
+          "empirical_coverage": 0.6906,
+          "mean_set_size": 1.211,
+          "singleton_rate": 0.7891,
+          "per_class_coverage": {
+            "coal_low_rank": 0.6875,
+            "coal_medium_rank": 0.45,
+            "coal_high_rank": 0.8375,
+            "sandstone": 0.725,
+            "claystone": 0.8375,
+            "limestone": 0.4125,
+            "quartz_vein": 0.6875,
+            "laterite": 0.8875
+          }
+        },
+        "0.90": {
+          "target_coverage": 0.9,
+          "empirical_coverage": 0.6344,
+          "mean_set_size": 1.0,
+          "singleton_rate": 1.0,
+          "per_class_coverage": {
+            "coal_low_rank": 0.6625,
+            "coal_medium_rank": 0.35,
+            "coal_high_rank": 0.8,
+            "sandstone": 0.6875,
+            "claystone": 0.7625,
+            "limestone": 0.3625,
+            "quartz_vein": 0.5875,
+            "laterite": 0.8625
+          }
+        },
+        "0.80": {
+          "target_coverage": 0.8,
+          "empirical_coverage": 0.6344,
+          "mean_set_size": 1.0,
+          "singleton_rate": 1.0,
+          "per_class_coverage": {
+            "coal_low_rank": 0.6625,
+            "coal_medium_rank": 0.35,
+            "coal_high_rank": 0.8,
+            "sandstone": 0.6875,
+            "claystone": 0.7625,
+            "limestone": 0.3625,
+            "quartz_vein": 0.5875,
+            "laterite": 0.8625
+          }
+        }
+      },
+      "class_conditional": {
+        "0.95": {
+          "target_coverage": 0.95,
+          "empirical_coverage": 0.6734,
+          "mean_set_size": 1.447,
+          "singleton_rate": 0.6078,
+          "per_class_coverage": {
+            "coal_low_rank": 0.7375,
+            "coal_medium_rank": 0.7,
+            "coal_high_rank": 0.8375,
+            "sandstone": 0.4625,
+            "claystone": 0.925,
+            "limestone": 0.425,
+            "quartz_vein": 0.55,
+            "laterite": 0.75
+          }
+        },
+        "0.90": {
+          "target_coverage": 0.9,
+          "empirical_coverage": 0.6391,
+          "mean_set_size": 1.052,
+          "singleton_rate": 0.9484,
+          "per_class_coverage": {
+            "coal_low_rank": 0.675,
+            "coal_medium_rank": 0.5125,
+            "coal_high_rank": 0.8,
+            "sandstone": 0.6125,
+            "claystone": 0.8375,
+            "limestone": 0.3375,
+            "quartz_vein": 0.5375,
+            "laterite": 0.8
+          }
+        },
+        "0.80": {
+          "target_coverage": 0.8,
+          "empirical_coverage": 0.6344,
+          "mean_set_size": 1.0,
+          "singleton_rate": 1.0,
+          "per_class_coverage": {
+            "coal_low_rank": 0.6625,
+            "coal_medium_rank": 0.35,
+            "coal_high_rank": 0.8,
+            "sandstone": 0.6875,
+            "claystone": 0.7625,
+            "limestone": 0.3625,
+            "quartz_vein": 0.5875,
+            "laterite": 0.8625
+          }
+        }
+      }
+    }
+  }
+}

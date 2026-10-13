@@ -1,0 +1,8 @@
+sample;shot;analyte;value;units;+/-;mdl;presentation
+LT-26-0012;1;Ni;1,62;%;0,05;0,01;bag
+LT-26-0012;2;Ni;1,48;%;0,05;0,01;bag
+LT-26-0012;1;Fe;38,5;%;0,6;0,02;bag
+LT-26-0012;2;Fe;36,9;%;0,6;0,02;bag
+LT-26-0012;1;Co;< 120;ppm;;;bag
+LT-26-0012;1;Cu;45;ppm;12;20;bag
+LT-26-0012;1;Au;ND;ppm;;7,5;bag

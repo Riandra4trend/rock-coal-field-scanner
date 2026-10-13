@@ -1,0 +1,31 @@
+import type { TTranslation } from "@/lib/i18n/locale";
+import type { COMMON_MESSAGE_EN } from "@/messages/common/message";
+
+export const COMMON_MESSAGE_ID: TTranslation<typeof COMMON_MESSAGE_EN> = {
+	BANNER: "Penyaringan indikatif, bukan hasil uji lab",
+	SYNTHETIC_DATA: "Data demo sintetis",
+	RETRY: "Coba lagi",
+	LOADING: "Memuat",
+	NOT_SET: "-",
+	TO: "sampai",
+	SEPARATOR: "  |  ",
+	SET_SEPARATOR: " / ",
+	LIST_SEPARATOR: ", ",
+	WIB: "WIB",
+	NORTH: "LU",
+	SOUTH: "LS",
+	EAST: "BT",
+	WEST: "BB",
+	KCAL_PER_KG: "kcal/kg",
+	MJ_PER_KG: "MJ/kg",
+	BTU_PER_LB: "Btu/lb",
+	PPM: "ppm",
+	PERCENT_UNIT: "%",
+	TAB_CAPTURE: "Ambil",
+	TAB_SAMPLES: "Sampel",
+	TAB_LAB: "Lab",
+	TAB_SETTINGS: "Pengaturan",
+	BACK: "Kembali",
+	SITE_COAL: "Pit batubara demo, Kaltim",
+	SITE_MINERAL: "Prospek demo, Sultra",
+};

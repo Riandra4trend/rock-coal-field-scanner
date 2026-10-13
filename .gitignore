@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+
+# Build output (Python wheels; the web export lives in mobile/dist, ignored by mobile/.gitignore)
+dist/
+
+# Node
+node_modules/
+
+# Generated data: synthetic feature caches, the demo database and stored photos.
+# Rebuild with npm run ml:train and npm run api:seed
+data/
+
+# Local environment: copy .env.example, never commit the copy
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

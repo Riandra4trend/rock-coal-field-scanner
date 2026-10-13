@@ -1,0 +1,36 @@
+# What CI would run on every push and pull request: the same `npm run ci` as a local run.
+# The repository has no remote yet, so this workflow has never executed; it documents the gate.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.23"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - name: Install
+        run: |
+          uv python install 3.12
+          uv sync --frozen
+          npm --prefix mobile ci
+      - name: Check, test and build
+        run: npm run ci
+      - name: Validate the compose file
+        run: docker compose config --quiet

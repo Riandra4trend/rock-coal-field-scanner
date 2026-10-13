@@ -1,0 +1,60 @@
+[project]
+name = "rock-coal-field-scanner"
+version = "0.1.0"
+description = "Workspace root. The product version lives in the root package.json"
+requires-python = ">=3.12,<3.13"
+dependencies = ["field-scanner-api", "field-scanner-ml", "scanner-core"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["api", "ml", "libs/scanner-core"]
+
+[tool.uv.sources]
+scanner-core = { workspace = true }
+field-scanner-api = { workspace = true }
+field-scanner-ml = { workspace = true }
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3",
+  "ruff>=0.7",
+  "mypy>=1.13",
+  "hypothesis>=6.115",
+  "httpx2>=0.1",
+]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib -p no:cacheprovider"
+testpaths = ["libs/scanner-core/tests", "ml/tests", "api/tests"]
+pythonpath = ["api/tests"]
+filterwarnings = ["error::DeprecationWarning:field_scanner.*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["mobile", "data", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "N", "RUF", "PL", "T20", "C4", "PT"]
+ignore = ["PLR0913", "PLR0917", "PLR2004", "N818", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["field_scanner", "scanner_core", "scanner_ml", "support"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["PLR0915", "PLC0415", "PT018"]
+"api/src/field_scanner/messages.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+plugins = ["pydantic.mypy"]
+mypy_path = ["libs/scanner-core/src", "api/src", "ml/src"]
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+module = ["onnxruntime.*", "skl2onnx.*", "sklearn.*", "onnx.*", "scipy.*"]
+ignore_missing_imports = true

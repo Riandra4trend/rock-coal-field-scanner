@@ -1,0 +1,222 @@
+{
+  "model_id": "rock-texture",
+  "model_version": "1.1.0",
+  "trained_at": "2026-10-13T20:14:02+00:00",
+  "onnx_file": "rock-texture.onnx",
+  "onnx_sha256": "ee6dd9a3ce4b8544cf75041573117a15179731aa1a88b50ccf102e39a283cd6c",
+  "input_name": "features",
+  "probabilities_output": "probabilities",
+  "feature_version": "texture-v2",
+  "feature_count": 54,
+  "generator_version": "synth-v1",
+  "classes": [
+    "coal_low_rank",
+    "coal_medium_rank",
+    "coal_high_rank",
+    "sandstone",
+    "claystone",
+    "limestone",
+    "quartz_vein",
+    "laterite"
+  ],
+  "feature_guard_file": "feature-guard.json",
+  "feature_guard_sha256": "77bf0da7fa538b586fe1091f5b54da0e76f01398437e3ca01e95333b56fa8b14",
+  "feature_guard_quantile": 0.99,
+  "training_data": "Procedural synthetic surface textures (ml/src/scanner_ml/synth.py) with simulated wet, dusty and shadowed surfaces and phone photography. Not field data; accuracy on real photos is unknown.",
+  "conformal": {
+    "default_alpha": 0.1,
+    "score": "1 - p(class)",
+    "by_mode": {
+      "marginal": {
+        "0.05": {
+          "alpha": 0.05,
+          "mode": "marginal",
+          "thresholds": [
+            0.7212154865264893,
+            0.7212154865264893,
+            0.7212154865264893,
+            0.7212154865264893,
+            0.7212154865264893,
+            0.7212154865264893,
+            0.7212154865264893,
+            0.7212154865264893
+          ],
+          "calibration_counts": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "0.1": {
+          "alpha": 0.1,
+          "mode": "marginal",
+          "thresholds": [
+            0.4903884530067444,
+            0.4903884530067444,
+            0.4903884530067444,
+            0.4903884530067444,
+            0.4903884530067444,
+            0.4903884530067444,
+            0.4903884530067444,
+            0.4903884530067444
+          ],
+          "calibration_counts": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "0.2": {
+          "alpha": 0.2,
+          "mode": "marginal",
+          "thresholds": [
+            0.21597516536712646,
+            0.21597516536712646,
+            0.21597516536712646,
+            0.21597516536712646,
+            0.21597516536712646,
+            0.21597516536712646,
+            0.21597516536712646,
+            0.21597516536712646
+          ],
+          "calibration_counts": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      },
+      "class_conditional": {
+        "0.05": {
+          "alpha": 0.05,
+          "mode": "class_conditional",
+          "thresholds": [
+            0.7992883175611496,
+            0.8578810095787048,
+            0.7202931046485901,
+            0.17492526769638062,
+            0.9649707861244678,
+            0.7780646234750748,
+            0.5658755600452423,
+            0.3110976815223694
+          ],
+          "calibration_counts": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "0.1": {
+          "alpha": 0.1,
+          "mode": "class_conditional",
+          "thresholds": [
+            0.6534920036792755,
+            0.7482584714889526,
+            0.5838523507118225,
+            0.06396573781967163,
+            0.7086073458194733,
+            0.44451606273651123,
+            0.25176066160202026,
+            0.08337390422821045
+          ],
+          "calibration_counts": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        },
+        "0.2": {
+          "alpha": 0.2,
+          "mode": "class_conditional",
+          "thresholds": [
+            0.35714656114578247,
+            0.5363002419471741,
+            0.30192703008651733,
+            0.013754844665527344,
+            0.3591238260269165,
+            0.19847136735916138,
+            0.11530923843383789,
+            0.02214604616165161
+          ],
+          "calibration_counts": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      }
+    }
+  },
+  "synthetic_metrics": {
+    "test": {
+      "top1_accuracy": 0.9175,
+      "unfamiliar_photo_rate": 0.0158,
+      "coverage_at_0_90": {
+        "target_coverage": 0.9,
+        "empirical_coverage": 0.9358,
+        "mean_set_size": 1.047,
+        "singleton_rate": 0.9533,
+        "per_class_coverage": {
+          "coal_low_rank": 0.92,
+          "coal_medium_rank": 0.9133,
+          "coal_high_rank": 0.8733,
+          "sandstone": 0.9867,
+          "claystone": 0.9333,
+          "limestone": 0.9067,
+          "quartz_vein": 0.9533,
+          "laterite": 1.0
+        }
+      }
+    },
+    "shifted_test": {
+      "top1_accuracy": 0.6344,
+      "unfamiliar_photo_rate": 0.0109,
+      "coverage_at_0_90": {
+        "target_coverage": 0.9,
+        "empirical_coverage": 0.6391,
+        "mean_set_size": 1.052,
+        "singleton_rate": 0.9484,
+        "per_class_coverage": {
+          "coal_low_rank": 0.675,
+          "coal_medium_rank": 0.5125,
+          "coal_high_rank": 0.8,
+          "sandstone": 0.6125,
+          "claystone": 0.8375,
+          "limestone": 0.3375,
+          "quartz_vein": 0.5375,
+          "laterite": 0.8
+        }
+      }
+    }
+  }
+}

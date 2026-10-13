@@ -1,0 +1,24 @@
+{
+  "level": 0.9,
+  "repeats": 5,
+  "new_samples_per_repeat": 600,
+  "data": "synthetic only (field_scanner.demo.coal_truth)",
+  "results": {
+    "gar_fit_20_pairs": {
+      "mean_coverage": 0.923,
+      "min_coverage": 0.865
+    },
+    "daf_fit_converted_20_pairs": {
+      "mean_coverage": 0.847,
+      "min_coverage": 0.793
+    },
+    "gar_fit_60_pairs": {
+      "mean_coverage": 0.907,
+      "min_coverage": 0.887
+    },
+    "daf_fit_converted_60_pairs": {
+      "mean_coverage": 0.776,
+      "min_coverage": 0.728
+    }
+  }
+}
